@@ -1,0 +1,9 @@
+{
+  "schema": "./src/db/schema.ts",
+  "out": "./drizzle",
+  "driver": "d1",
+  "dbCredentials": {
+    "wranglerConfigPath": "wrangler.toml",
+    "dbName": "iron-db"
+  }
+}

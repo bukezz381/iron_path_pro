@@ -1,0 +1,19 @@
+{
+  "name": "iron-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:api": "npm run dev --workspace=api",
+    "build:shared": "npm run build --workspace=@ironpath/shared"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "react-router-dom": "^7.11.0"
+  }
+}
